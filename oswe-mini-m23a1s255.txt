@@ -1,0 +1,99 @@
+User: Prompt
+You are a maintainer of an existing open-source frontend Todo application who wants to make the repository more welcoming to external contributors.
+
+A set of existing issues has already been collected and provided in issues.json.
+
+Please review these issues and determine which ones should be labeled as:
+
+Good First Issue
+
+Help Wanted
+
+Neither (if an issue is not suitable for either label at this stage)
+
+For each issue, briefly explain your reasoning, focusing on scope, risk, required project context, and contributor experience.
+
+Title
+Frontend Todo Application – Issue Triage for Good First Issue & Help Wanted
+Description
+This task evaluates the model’s ability to perform maintainer-style issue triage for an evolving frontend project.
+
+The model should classify the provided issues into:
+
+Good First Issue:
+Small, low-risk, well-scoped tasks suitable for first-time contributors with minimal project context.
+
+Help Wanted:
+Moderately complex or cross-cutting tasks where maintainers would benefit from help from external contributors.
+
+Neither:
+Issues that are too complex, ambiguous, or not yet ready to be labeled for contributors.
+
+The focus is on applying appropriate labels with clear reasoning, demonstrating sound judgment about scope, risk, and contributor experience.
+
+GitHub Copilot: Next step: I'll open and review the collected issues in issues.json to triage them into "Good First Issue", "Help Wanted", or "Neither". I'll list each issue with concise rationale next.
+
+Read [](file:///c%3A/Users/v-tianji/Desktop/ghcpd/v-tianji_26_01_02_case1/issues.json)
+
+## Quick finding ✅
+Great news — the issue set contains many clear, low-risk tasks that are excellent for onboarding (e.g., small UI/bug fixes and a few isolated feature additions). A few issues are large or architectural and should **not** be exposed to new contributors until they're broken down or have maintainer-led design work.
+
+---
+
+## Triage summary (concise) 🔍
+| # | Title | Recommended label | Rationale (scope · risk · contributor experience) |
+|---:|---|---:|---|
+| 1 | Fix typo in task list | **Good First Issue** ✅ | Single-line change in TaskList.tsx; trivial, zero risk, perfect for first PR. |
+| 2 | Improve delete button styling and interaction | **Good First Issue** ✅ | Local UI + small confirmation UX in `TaskItem.*`; low risk and quick feedback loop. |
+| 3 | Add task description field display and editing | **Help Wanted** 🛠️ | Medium scope across `TaskForm`/`TaskItem`/`App`; needs data-flow understanding. Good for contributors with some React experience. |
+| 4 | Implement task filtering | **Help Wanted** 🛠️ | Cross-component integration (`FilterBar`, `TaskList`, `App`); clear but requires moderate context. |
+| 5 | Add task due date functionality | **Help Wanted** 🛠️ | Multi-part (UI, validation, sorting); moderate–high scope and edge cases (validation, migrations). |
+| 6 | Optimize task list rendering performance | **Help Wanted** 🛠️ | Requires benchmarking and careful changes (virtualization / memoization); medium risk if done incorrectly. |
+| 7 | Add internationalization support (i18n) | **Help Wanted** 🛠️ | Cross-cutting text extraction and infra work; well-scoped but not ideal as a first contribution. |
+| 8 | Implement data persistence (LocalStorage) | **Good First Issue** ✅ | Narrow, well-bounded (`src/utils/storage.ts`, `App.tsx`); clear acceptance criteria — good onboarding task. |
+| 9 | Add unit test coverage | **Help Wanted** 🛠️ | Valuable and incremental but involves tool/config setup (Jest/RTL) and CI — needs moderate experience. |
+| 10 | Refactor state management → Context API | **Neither** ⚠️ | Large, risky architectural change requiring deep project knowledge and coordinated review. |
+| 11 | Fix priority display color issue | **Good First Issue** ✅ | Small bug with reproduction steps in `TaskItem.tsx`; quick win for new contributors. |
+| 12 | Improve form validation and error messages | **Good First Issue** ✅ | Local to `TaskForm`; clear UX acceptance criteria and low risk. |
+| 13 | Add keyboard shortcut support | **Help Wanted** 🛠️ | Medium scope with accessibility concerns and global event handling — not first-timer trivial. |
+| 14 | Implement task search functionality | **Help Wanted** 🛠️ | Medium, independent feature (`SearchBar`, `search.ts`) — good for contributors with some JS experience. |
+| 15 | Add task statistics panel | **Good First Issue** ✅ | Display-only component (`StatsPanel`) with simple logic — low risk and fast feedback. |
+| 16 | Implement drag-and-drop sorting | **Help Wanted** 🛠️ | Library integration + state sync; moderate–high complexity and potential UX edge-cases. |
+| 17 | Add dark theme support | **Help Wanted** 🛠️ | Cross-file CSS/Context work; doable incrementally but not a trivial one-off. |
+| 18 | Optimize mobile responsive layout | **Good First Issue** ✅ | CSS-focused, low risk, good for contributors who know responsive design. |
+| 19 | Refactor core architecture: plugin system | **Neither** ⚠️ | Very large, design-heavy, long timeline — requires maintainer-led design and roadmap. |
+| 20 | Improve error handling and user feedback | **Help Wanted** 🛠️ | Multi-part (ErrorBoundary, toasts, network handling) — split into smaller issues for first-timers. |
+
+---
+
+## Top immediate "Good First Issue" picks (promote these) 🌟
+- #1 `Fix typo in task list` — instant win, fast merge.  
+- #11 `Fix priority display color issue` — clear bug with reproduction.  
+- #12 `Improve form validation and error messages` — meaningful UX improvement, self-contained.  
+- #8 `Implement data persistence (LocalStorage)` — good onboarding that touches core app flow.  
+- #15 `Add task statistics panel` — visible UI change; easy to verify.
+
+---
+
+## Suggested maintainer actions (next steps) 🧭
+1. Add the recommended label to each issue and include a 1–3 line “how to start” checklist (required files, dev commands, expected behavior).  
+2. For Help Wanted / large issues, split into smaller sub-issues (e.g., for #5: add date input → display → sorting → validation). Mark those sub-tasks as Good First Issue where appropriate.  
+3. Add reproduction steps, tests-to-write, and a minimal working example for every bug/feature issue (reduces onboarding friction).  
+4. Provide a short “starter hint” in Good First Issues: exact files/lines to inspect and a suggested PR checklist.  
+5. Tag at least one maintainer or reviewer on larger PRs and add a “mentor: available” label to encourage reviewers.
+
+---
+
+## Short template you can copy for each Good First Issue ✍️
+- What to change (files/lines)  
+- How to run locally (`npm run dev`) and verify (expected UI/DOM)  
+- Suggested tests to add (if any)  
+- Small first-step PR suggestion (e.g., "Submit a PR that only changes the text / style")
+
+---
+
+If you want, I can:
+- apply these labels and add starter-checklists to the issues in issues.json, or
+- generate ready-to-post issue descriptions/PR templates for the top 6 Good First Issues.
+
+Which follow-up would you like me to do next?
