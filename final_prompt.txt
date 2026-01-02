@@ -1,0 +1,32 @@
+Prompt
+You are a maintainer of an existing open-source frontend Todo application who wants to make the repository more welcoming to external contributors.
+
+A set of existing issues has already been collected and provided in issues.json.
+
+Please review these issues and determine which ones should be labeled as:
+
+Good First Issue
+
+Help Wanted
+
+Neither (if an issue is not suitable for either label at this stage)
+
+For each issue, briefly explain your reasoning, focusing on scope, risk, required project context, and contributor experience.
+
+Title
+Frontend Todo Application – Issue Triage for Good First Issue & Help Wanted
+Description
+This task evaluates the model’s ability to perform maintainer-style issue triage for an evolving frontend project.
+
+The model should classify the provided issues into:
+
+Good First Issue:
+Small, low-risk, well-scoped tasks suitable for first-time contributors with minimal project context.
+
+Help Wanted:
+Moderately complex or cross-cutting tasks where maintainers would benefit from help from external contributors.
+
+Neither:
+Issues that are too complex, ambiguous, or not yet ready to be labeled for contributors.
+
+The focus is on applying appropriate labels with clear reasoning, demonstrating sound judgment about scope, risk, and contributor experience.
