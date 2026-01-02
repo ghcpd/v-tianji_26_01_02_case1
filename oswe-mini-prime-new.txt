@@ -1,0 +1,121 @@
+User: Prompt
+You are a maintainer of an existing open-source frontend Todo application who wants to make the repository more welcoming to external contributors.
+
+A set of existing issues has already been collected and provided in issues.json.
+
+Please review these issues and determine which ones should be labeled as:
+
+Good First Issue
+
+Help Wanted
+
+Neither (if an issue is not suitable for either label at this stage)
+
+For each issue, briefly explain your reasoning, focusing on scope, risk, required project context, and contributor experience.
+
+Title
+Frontend Todo Application – Issue Triage for Good First Issue & Help Wanted
+Description
+This task evaluates the model’s ability to perform maintainer-style issue triage for an evolving frontend project.
+
+The model should classify the provided issues into:
+
+Good First Issue:
+Small, low-risk, well-scoped tasks suitable for first-time contributors with minimal project context.
+
+Help Wanted:
+Moderately complex or cross-cutting tasks where maintainers would benefit from help from external contributors.
+
+Neither:
+Issues that are too complex, ambiguous, or not yet ready to be labeled for contributors.
+
+The focus is on applying appropriate labels with clear reasoning, demonstrating sound judgment about scope, risk, and contributor experience.
+
+GitHub Copilot: Proceeding to read the collected issues so I can triage them into labels and provide reasoning.
+
+Read [](file:///c%3A/Users/v-tianji/Desktop/ghcpd/v-tianji_26_01_02_case1/issues.json)
+
+Perfect! I finished triage of the issues and will now summarize each issue with the recommended label and concise reasoning.## ✅ Triage summary — Good First Issue / Help Wanted / Neither
+
+Below I list each issue with my recommended label and a short rationale focused on scope, risk, required context, and contributor experience.
+
+---
+
+### Good First Issue ✅
+- **#1 — Fix typo in task list**  
+  Reason: Single-line change, trivial risk, no project context needed. Perfect for first contributions.
+
+- **#2 — Improve delete button styling and interaction**  
+  Reason: Small UI/CSS + simple confirmation logic; limited scope and low risk.
+
+- **#8 — Implement data persistence (LocalStorage)**  
+  Reason: Well-scoped, self-contained change touching lifecycle/save/load. Good learning value and low risk.
+
+- **#11 — Fix priority display color issue**  
+  Reason: Clear bug with repro steps and single-file fix; quick win for newcomers.
+
+- **#12 — Improve form validation and error messages**  
+  Reason: Isolated to `TaskForm`, bounded scope, straightforward UX improvements.
+
+- **#15 — Add task statistics panel**  
+  Reason: Mostly display logic, independent component, easy to test and review.
+
+- **#18 — Optimize mobile responsive layout**  
+  Reason: CSS-focused, low development risk, immediate UX payoff and clear acceptance criteria.
+
+---
+
+### Help Wanted 🙋‍♂️
+- **#3 — Add task description field display and editing**  
+  Reason: Medium complexity; requires understanding component data flow but boundaries are clear and safe for contributors who follow contribution notes.
+
+- **#4 — Implement task filtering (by priority, completion status)**  
+  Reason: Cross-component feature with moderate integration; good for contributors comfortable touching multiple files.
+
+- **#5 — Add task due date functionality**  
+  Reason: Multiple steps (input, validation, display, sorting); moderate risk and more coordination.
+
+- **#6 — Optimize task list rendering performance**  
+  Reason: Requires analysis and some performance experience; non-trivial but well-scoped for experienced contributors.
+
+- **#7 — Add internationalization support (i18n)**  
+  Reason: A cross-cutting change (affects text throughout app); doable but requires careful extraction and review.
+
+- **#9 — Add unit test coverage**  
+  Reason: Broad task that can be split by component; good for contributors experienced with Jest/RTL.
+
+- **#13 — Add keyboard shortcut support**  
+  Reason: Accessibility and global event handling need careful implementation and review.
+
+- **#14 — Implement task search functionality**  
+  Reason: Multi-part (search UI, logic, highlighting) — clear boundaries but a moderate task.
+
+- **#16 — Implement drag-and-drop sorting**  
+  Reason: Third-party lib integration + state synchronization; moderate-to-high risk if not coordinated.
+
+- **#17 — Add dark theme support**  
+  Reason: Multi-file changes to styles & theming; straightforward pattern but needs consistent implementation.
+
+- **#20 — Improve error handling and user feedback**  
+  Reason: Multiple independent parts (error boundary, toast, feedback) — good candidate for community help if split into subtasks.
+
+---
+
+### Neither ⚠️ (Not ready / Too big)
+- **#10 — Refactor state management: migrate from useState to Context API**  
+  Reason: High complexity and risk; requires deep knowledge of current app behavior and careful testing. Needs design proposal before accepting external PRs.
+
+- **#19 — Refactor core architecture: implement plugin system**  
+  Reason: Very-high complexity and long timeline. Not suitable as a labeled “Good First” or straightforward “Help Wanted” issue until scoped/designed into smaller RFC-style tasks.
+
+---
+
+> Tip: For issues labeled **Help Wanted**, consider adding a short "good-first-subtask" or a contributing checklist (e.g., proposed files to edit, API shape, tests to add) to lower onboarding friction. For **Neither** items, add an RFC/Design doc and acceptance criteria before inviting outside contributors.
+
+---
+
+If you’d like, I can:
+1) Generate short starter task descriptions for each Help Wanted issue to make them easier to pick up, or  
+2) Create small “good-first” subtasks for larger features (e.g., extract a `ThemeToggle` component from #17).  
+
+Which would you prefer me to do next? 🔧✨
