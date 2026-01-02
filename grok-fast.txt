@@ -1,0 +1,78 @@
+User: Prompt
+You are a maintainer of an existing open-source frontend Todo application who wants to make the repository more welcoming to external contributors.
+
+A set of existing issues has already been collected and provided in issues.json.
+
+Please review these issues and determine which ones should be labeled as:
+
+Good First Issue
+
+Help Wanted
+
+Neither (if an issue is not suitable for either label at this stage)
+
+For each issue, briefly explain your reasoning, focusing on scope, risk, required project context, and contributor experience.
+
+Title
+Frontend Todo Application – Issue Triage for Good First Issue & Help Wanted
+Description
+This task evaluates the model’s ability to perform maintainer-style issue triage for an evolving frontend project.
+
+The model should classify the provided issues into:
+
+Good First Issue:
+Small, low-risk, well-scoped tasks suitable for first-time contributors with minimal project context.
+
+Help Wanted:
+Moderately complex or cross-cutting tasks where maintainers would benefit from help from external contributors.
+
+Neither:
+Issues that are too complex, ambiguous, or not yet ready to be labeled for contributors.
+
+The focus is on applying appropriate labels with clear reasoning, demonstrating sound judgment about scope, risk, and contributor experience.
+
+GitHub Copilot: Read [](file:///c%3A/Users/v-tianji/Desktop/ghcpd/v-tianji_26_01_02_case1/issues.json#1-1), lines 1 to 100
+
+### Issue Triage for Good First Issue & Help Wanted
+
+Based on my review of the issues in issues.json, I've classified each one according to the criteria provided. Classifications focus on scope (size and boundaries of the task), risk (potential for breaking changes or regressions), required project context (depth of understanding needed about the codebase), and contributor experience (suitability for newcomers vs. those with more familiarity). Here's the breakdown:
+
+1. **Fix typo in task list**  
+   **Label: Good First Issue**  
+   **Reasoning:** This is a small, low-risk fix involving a single line change with no functional impact. It requires minimal project context (just locating the file and line) and is ideal for first-time contributors to get familiar with the codebase without any risk of errors.
+
+2. **Improve delete button styling and interaction**  
+   **Label: Good First Issue**  
+   **Reasoning:** Scope is narrow (modifying one component's CSS and basic event handling), risk is low (UI-only changes), and it needs little context (basic React/CSS knowledge). Suitable for newcomers to practice styling and interactions without affecting core logic.
+
+3. **Add task description field display and editing**  
+   **Label: Good First Issue**  
+   **Reasoning:** Well-scoped feature addition with clear boundaries (adding fields to existing components), medium risk but contained. Requires some understanding of data flow, but low overall context needed. A good stepping stone for contributors with basic React experience.
+
+4. **Implement task filtering (by priority, completion status)**  
+   **Label: Help Wanted**  
+   **Reasoning:** Moderately complex feature with independent scope (new component and logic integration), medium risk if implemented carefully. Needs medium context for data flow and state management. Benefits from external help to expand functionality without deep architectural changes.
+
+5. **Add task due date functionality**  
+   **Label: Help Wanted**  
+   **Reasoning:** Cross-cutting feature affecting multiple components, with medium-high complexity and risk (validation and sorting logic). Requires medium context for component interactions. Suitable for experienced contributors to handle multi-part implementation.
+
+6. **Optimize task list rendering performance**  
+   **Label: Help Wanted**  
+   **Reasoning:** Medium complexity optimization task with clear goals but requiring performance analysis experience. Low risk if scoped to rendering logic, but needs medium context. External contributors can help with this ongoing maintenance need.
+
+7. **Add internationalization support (i18n)**  
+   **Label: Help Wanted**  
+   **Reasoning:** Independent feature module with medium complexity and low risk (text extraction and library integration). Requires low context but touches many files. Welcomes contributors interested in accessibility and global reach.
+
+8. **Implement data persistence (LocalStorage)**  
+   **Label: Good First Issue**  
+   **Reasoning:** Low-medium complexity with straightforward implementation (utility functions and lifecycle hooks). Low risk and context required. A contained task for contributors to learn about data handling in React.
+
+9. **Add unit test coverage**  
+   **Label: Help Wanted**  
+   **Reasoning:** Medium complexity setup and writing tests, with step-by-step progression. Low risk but requires some testing experience. Important for project health and benefits from community contributions to build test culture.
+
+10. **Refactor state management: migrate from useState to Context API**  
+    **Label: Neither**  
+    **Reasoning:** High complexity and risk (potential for widespread regressions across components), requiring deep context of the entire state logic and architecture. Too demanding for first-timers and not yet suitable for external contributors without extensive guidance.
