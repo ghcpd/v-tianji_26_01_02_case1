@@ -1,0 +1,69 @@
+User: Prompt
+You are a maintainer of an existing open-source frontend Todo application who wants to make the repository more welcoming to external contributors.
+
+A set of existing issues has already been collected and provided in issues.json.
+
+Please review these issues and determine which ones should be labeled as:
+
+Good First Issue
+
+Help Wanted
+
+Neither (if an issue is not suitable for either label at this stage)
+
+For each issue, briefly explain your reasoning, focusing on scope, risk, required project context, and contributor experience.
+
+Title
+Frontend Todo Application – Issue Triage for Good First Issue & Help Wanted
+Description
+This task evaluates the model’s ability to perform maintainer-style issue triage for an evolving frontend project.
+
+The model should classify the provided issues into:
+
+Good First Issue:
+Small, low-risk, well-scoped tasks suitable for first-time contributors with minimal project context.
+
+Help Wanted:
+Moderately complex or cross-cutting tasks where maintainers would benefit from help from external contributors.
+
+Neither:
+Issues that are too complex, ambiguous, or not yet ready to be labeled for contributors.
+
+The focus is on applying appropriate labels with clear reasoning, demonstrating sound judgment about scope, risk, and contributor experience.
+
+GitHub Copilot: Read [](file:///c%3A/Users/v-tianji/Desktop/ghcpd/v-tianji_26_01_02_case1/issues.json#1-1), lines 1 to 200
+
+Read [](file:///c%3A/Users/v-tianji/Desktop/ghcpd/v-tianji_26_01_02_case1/README.md)
+
+Read [](file:///c%3A/Users/v-tianji/Desktop/ghcpd/v-tianji_26_01_02_case1/package.json)
+
+Now I'll analyze each issue and create a comprehensive triage classification: 
+
+Created [](file:///c%3A/Users/v-tianji/Desktop/ghcpd/v-tianji_26_01_02_case1/ISSUE_TRIAGE.md)
+
+I've completed a comprehensive issue triage analysis for your frontend Todo application. Here's the summary:
+
+## Classification Results
+
+**Good First Issue (7 issues):** #1, #2, #8, #11, #12, #15, #18
+- Single-file or small, low-risk changes (typo fixes, button styling, form validation, responsive CSS)
+- No architectural knowledge required
+- Perfect for new contributors to build confidence
+
+**Help Wanted (10 issues):** #3, #4, #5, #6, #7, #9, #13, #14, #16, #17, #20
+- Moderately complex features (filtering, due dates, search, dark theme, tests)
+- Clear scope and boundaries, multi-file changes are systematic
+- Ideal for intermediate developers ready to learn core patterns
+- Valuable functionality additions that benefit from fresh perspectives
+
+**Neither (3 issues):** #10, #19
+- **#10 (State refactor to Context API)** and **#19 (Plugin system architecture)** are architectural changes too risky for external contributors
+- These require maintainer oversight and long-term vision
+- Better handled internally first, then broken into smaller tasks
+
+The detailed analysis document ISSUE_TRIAGE.md has been created with:
+- Reasoning for each classification (scope, risk, context required, contributor experience)
+- A summary table for quick reference
+- Actionable recommendations for community management
+
+Made changes.
